@@ -1,0 +1,17 @@
+[project]
+name = "brand-mentions"
+version = "0.1.0"
+description = "Every morning: who talked about your brand, tagged complaint, praise or looking to buy"
+requires-python = ">=3.13"
+dependencies = [
+    "dagflows>=0.7.2",
+    "feedparser>=6",
+    "onnxruntime>=1.20",
+    "tokenizers>=0.21,<1.0",
+    "numpy>=2",
+    "resend>=2",
+    "jinja2>=3.1",
+    "css-inline>=0.14",
+    "google-api-python-client>=2.204.1",
+    "huggingface-hub>=2.8.0",
+]
