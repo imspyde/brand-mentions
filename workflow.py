@@ -69,7 +69,7 @@ def comments(brands: Brands, ctx: Ctx) -> dict:
 
 @wf.node(
     depends=[news, youtube, comments],
-    execution=Execution(machine="gp-2", timeout_secs=600),
+    execution=Execution(machine="gp-4", timeout_secs=600),
 )
 def tag(inputs: Inputs, ctx: Ctx) -> dict:
     names = ["news", "youtube", "comments"]
